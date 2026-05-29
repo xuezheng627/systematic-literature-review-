@@ -1,0 +1,6 @@
+interface:
+  display_name: "Systematic Literature Review"
+  short_description: "Find the best recent papers, then synthesize and visualize them."
+  default_prompt: "Use $systematic-literature-review to find the best 30 high-impact papers from the last year for my keywords, handle school/library PDF access when needed, produce a bilingual review, and build an interactive classification dashboard."
+policy:
+  allow_implicit_invocation: true
